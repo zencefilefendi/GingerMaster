@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Forensics output (may contain sensitive data)
+GingerMaster_Forensics/
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
